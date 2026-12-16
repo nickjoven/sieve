@@ -41,7 +41,7 @@ that supersede the originals, and the originals stay addressable.
    - node `33b50b35b6e74fa3e8060f74a54f604e7d5a4f3b269530d0270bba253a4ac6ea`
 
 6. **HONEST/low** (unverified) — README.md:48-61 "How Much It Saves": `catbus stats` prints bytes and ~4 bytes/token estimates; sample shows handoff block 619/155, cdom bundle 10801/2701, artifact dag.rs 31675/7919, "handoff is 51.2x smaller than re-sending the artifacts"
-   - evidence: Implemented in cmd_stats (src/main.rs:581-650): BYTES_PER_TOKEN=4 with div_ceil (:546-550, tested :1086-1093); ratio = artifacts_total / handoff_block bytes (:605-609). Sample numbers match the ket demo transcript (/home/nick/code/ket/docs/DEMO.md:143-150) exactly; the README elides the 'packet json' and 'artifacts total' rows the real output prints (:626-644). Caveat: the ratio compares a user-written summary plus pointers against the pointed-to bytes, so it is large whenever artifacts are large regardless of whether the summary preserves anything; the README wording ('smaller than re-sending the artifacts') states exactly what is computed. Could not execute the binary to reproduce (command approval denied).
+   - evidence: Implemented in cmd_stats (src/main.rs:581-650): BYTES_PER_TOKEN=4 with div_ceil (:546-550, tested :1086-1093); ratio = artifacts_total / handoff_block bytes (:605-609). Sample numbers match the ket demo transcript (ket repository, docs/DEMO.md:143-150) exactly; the README elides the 'packet json' and 'artifacts total' rows the real output prints (:626-644). Caveat: the ratio compares a user-written summary plus pointers against the pointed-to bytes, so it is large whenever artifacts are large regardless of whether the summary preserves anything; the README wording ('smaller than re-sending the artifacts') states exactly what is computed. Could not execute the binary to reproduce (command approval denied).
    - node `ed6339b96a5b661f720810220ee96b8f04c8836b941a76e7a50073a4bca0ca18`
 
 7. **OVERSTATING/low** (unverified) — README.md:98-105 "`Cargo.toml` uses the remote ket repo:" with `ket-cas = { git = "https://github.com/nickjoven/ket", package = "ket-cas" }` etc.
@@ -53,7 +53,7 @@ that supersede the originals, and the originals stay addressable.
    - node `58b7c3ed4f058f6f142b7614ae3ecd25fc3855dde3e25102230ddcbb3e1a21c7`
 
 9. **NEUTRAL-FACT/info** (unverified) — README.md:28-29 link to "the ket + catbus demo" at github.com/nickjoven/ket/blob/main/docs/DEMO.md
-   - evidence: /home/nick/code/ket/docs/DEMO.md exists locally and contains the catbus pack/handoff/stats/guard/unpack/diff transcript (lines 111-181) whose output matches this code's formats (render_handoff src/main.rs:511-541; stats table :625-648). Whether it is pushed to ket's main was not verifiable (git command approval denied). DEMO.md:22-23 installs via `cargo install --git`, whereas this README uses `cargo run --` throughout.
+   - evidence: ket repository, docs/DEMO.md exists locally and contains the catbus pack/handoff/stats/guard/unpack/diff transcript (lines 111-181) whose output matches this code's formats (render_handoff src/main.rs:511-541; stats table :625-648). Whether it is pushed to ket's main was not verifiable (git command approval denied). DEMO.md:22-23 installs via `cargo install --git`, whereas this README uses `cargo run --` throughout.
    - node `a6be71271500d8a2ab4a606725f5604fbe3b7b53eb4c35b91532c0126169fc17`
 
 10. **NEUTRAL-FACT/info** (unverified) — README.md:92-96 "The example workflow is also published on GitHub Pages: https://nickjoven.github.io/catbus/"
