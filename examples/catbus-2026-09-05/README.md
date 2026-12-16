@@ -21,6 +21,12 @@ KET_HOME=$PWD/.ket python3 ../../sieve.py ledger d499407b5f97532e30208acafed2ce6
 KET_HOME=$PWD/.ket ket verify   <any cid>          # bytes still match their name
 ```
 
+One redaction, made 2026-12-16 and not by the run: in the evidence text of
+findings 6 and 9, `LEDGER.md` cited a file by an absolute path on the machine
+that ran the audit. That citation now reads "ket repository, docs/DEMO.md".
+Nothing else was changed. The node ids on those two rows address the original
+wording, so a re-render from the store shows the original citation.
+
 What it found that mattered, and what happened next:
 
 - **`catbus guard` never handed the handoff to the agent it wrapped.** The block
