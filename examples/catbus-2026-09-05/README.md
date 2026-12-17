@@ -27,6 +27,12 @@ that ran the audit. That citation now reads "ket repository, docs/DEMO.md".
 Nothing else was changed. The node ids on those two rows address the original
 wording, so a re-render from the store shows the original citation.
 
+Commit ids in this example (`LEDGER.md`, `graph.mmd`, this file) are the ids
+the audit saw. The histories of catbus and ket were rewritten on 2026-12-17
+and every commit id in them changed; `docs/history-rewrite-2026-12.map` in
+each of those repositories translates an old id to the new one. The ids here
+were left as recorded.
+
 What it found that mattered, and what happened next:
 
 - **`catbus guard` never handed the handoff to the agent it wrapped.** The block
